@@ -99,8 +99,5 @@ Puoi scaricare l'ultima versione pronta all'uso senza dover compilare il codice:
 
 ## ⚠️ Disclaimer
 
-Questo progetto è stato sviluppato **esclusivamente a scopo didattico e dimostrativo**. 
+Progetto realizzato **solo a scopo didattico**. L'autore non incoraggia il download di materiale protetto da copyright e declina ogni responsabilità per usi impropri. L'utente è tenuto a rispettare i **Termini di Servizio** delle piattaforme e le leggi sul diritto d'autore. Software fornito *"così com'è"*.
 
-- L'autore non promuove né incoraggia il download di materiale protetto da copyright.
-- L'utente è l'unico responsabile dell'uso di questo software e deve assicurarsi di rispettare i **Termini di Servizio** delle piattaforme di origine e le leggi vigenti sul diritto d'autore.
-- Il software viene fornito *"così com'è"*, senza alcuna garanzia.
