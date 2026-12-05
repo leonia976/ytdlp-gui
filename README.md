@@ -79,5 +79,7 @@ Al termine della compilazione troverai:
 
 
 ## Cambio icona
-aggiungere app-icon.png nella root e poi
-pnpm tauri icon app-icon.png
+aggiungere app-icon.png nella root e poi:
+```powershell
+pnpm tauri icon app-icon.pn
+```
