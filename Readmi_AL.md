@@ -1,4 +1,4 @@
-# yt-dlp GUI by Alfonso Leoni
+# yt-dlp GUI 
 
 Interfaccia grafica desktop moderna (tema **Carbon Dark / Terminal**) costruita con **Rust**, **Tauri v2** e **Svelte 5 + TypeScript** per scaricare video e audio tramite `yt-dlp`.
 
