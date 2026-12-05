@@ -31,23 +31,22 @@ Interfaccia grafica desktop moderna (tema **Carbon Dark / Terminal**) costruita 
 ## Prerequisiti di sistema (Windows)
 
 ```powershell
-# 1. Installa Rust (Cargo)
+# 1. Installa Rust
 winget install --id Rustlang.Rustup
 
 # 2. Installa Node.js (LTS)
 winget install --id OpenJS.NodeJS.LTS
 
-# 3. Installa Visual Studio C++ Build Tools (richiesto dal linker Rust su Windows)
+# 3. Installa Visual Studio C++ Build Tools
 winget install Microsoft.VisualStudio.2022.BuildTools --override "--quiet --wait --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended"
 ```
 
-Dopo l'installazione, **chiudi e riapri PowerShell** per aggiornare le variabili d'ambiente, poi installa `pnpm`:
+Dopo l'installazione, **chiudi e riapri PowerShell**, poi installa `pnpm`:
 
 ```powershell
 npm install -g pnpm
 ```
 
----
 
 ## Installazione, Sviluppo e Build
 
