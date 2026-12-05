@@ -1,4 +1,4 @@
-Aggiornato (si) 05-12-2026 16:07
+Aggiornato (si) 05-12-2026 16:00
 
 # yt-dlp GUI 
 
