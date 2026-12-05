@@ -1,3 +1,5 @@
+Aggiornato (si) 05-12-2026 16:07
+
 # yt-dlp GUI 
 
 Interfaccia grafica desktop moderna (tema **Carbon Dark / Terminal**) costruita con **Rust**, **Tauri v2** e **Svelte 5 + TypeScript** per scaricare video e audio tramite [yt-dlp](https://github.com/yt-dlp/yt-dlp)
