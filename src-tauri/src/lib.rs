@@ -220,7 +220,7 @@ async fn ensure_dependencies(app: AppHandle) -> Result<String, String> {
 
     if !ffmpeg_path.exists() || !ffprobe_path.exists() {
         let zip_path = bin_dir.join("ffmpeg.zip");
-        let url = "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip";
+        let url = "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip";
         download_file(&app, url, &zip_path, "FFmpeg e FFprobe").await?;
         let _ = app.emit("setup-status", "Estrazione di ffmpeg.exe e ffprobe.exe...");
         extract_exe_from_zip(&zip_path, "bin/ffmpeg.exe", &ffmpeg_path)?;

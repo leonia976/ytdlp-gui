@@ -21,7 +21,7 @@
     timestamp: string;
   }
 
-  type TabName = 'download' | 'coda' | 'storia' | 'impostazioni' | 'info';
+  type TabName = 'Download' | 'Coda' | 'Cronologia' | 'Impostazioni' | 'Info';
   let activeTab = $state<TabName>('download');
 
   let rawUrls = $state('');
@@ -313,7 +313,7 @@
       class:active={activeTab === 'history'}
       onclick={() => (activeTab = 'history')}
     >
-      Storia
+      Cronologia
       {#if historyItems.length > 0}
         <span class="tab-badge">{historyItems.length}</span>
       {/if}
@@ -348,7 +348,7 @@
         onkeydown={(e) => e.key === 'Enter' && handleOpenSniffer()}
       />
       <button type="button" class="btn-sniffer" onclick={handleOpenSniffer}>
-        Sniffa
+        Sniff
       </button>
     </div>
 
