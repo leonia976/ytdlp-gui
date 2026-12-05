@@ -86,3 +86,10 @@ Al termine della compilazione troverai:
 pnpm tauri icon app-icon.png
 ```
 
+## ⚠️ Disclaimer
+
+Questo progetto è stato sviluppato **esclusivamente a scopo didattico e dimostrativo**. 
+
+- L'autore non promuove né incoraggia il download di materiale protetto da copyright.
+- L'utente è l'unico responsabile dell'uso di questo software e deve assicurarsi di rispettare i **Termini di Servizio** delle piattaforme di origine e le leggi vigenti sul diritto d'autore.
+- Il software viene fornito *"così com'è"*, senza alcuna garanzia.
