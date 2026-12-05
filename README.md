@@ -94,7 +94,7 @@ Puoi scaricare l'ultima versione pronta all'uso senza dover compilare il codice:
 3. Avvia il programma.
 
 > [!TIP]
-> **Windows SmartScreen / macOS:** Essendo un progetto indipendente non firmato digitalmente, il sistema operativo potrebbe mostrare un avviso di sicurezza al primo avvio. Clicca su *"Ulteriori informazioni"* -> *"Esegui comunque"* per procedere.
+> **Windows SmartScreen:** Essendo un progetto indipendente non firmato digitalmente, il sistema operativo potrebbe mostrare un avviso di sicurezza al primo avvio. Clicca su *"Ulteriori informazioni"* -> *"Esegui comunque"* per procedere.
 
 
 ## ⚠️ Disclaimer
