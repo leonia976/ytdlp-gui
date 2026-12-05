@@ -79,7 +79,10 @@ Al termine della compilazione troverai:
 
 
 ## Cambio icona
-aggiungere app-icon.png nella root e poi:
+1. Aggiungi la tua icona, rinominala in `app-icon.png` e copiala nella root del progetto.
+2. Genera tutte le icone necessarie eseguendo dal terminale:
+
 ```powershell
-pnpm tauri icon app-icon.pn
+pnpm tauri icon app-icon.png
 ```
+
