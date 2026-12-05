@@ -1,4 +1,5 @@
-Aggiornato (si) 05-12-2026 16:00
+🟢 Stato: **Aggiornato** (`05-12-2026` alle `16:00`)
+
 
 # yt-dlp GUI 
 
