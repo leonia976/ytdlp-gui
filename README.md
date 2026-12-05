@@ -86,6 +86,17 @@ Al termine della compilazione troverai:
 pnpm tauri icon app-icon.png
 ```
 
+## 📥 Download
+Puoi scaricare l'ultima versione pronta all'uso senza dover compilare il codice:
+
+1. Vai nella sezione [**Releases**](https://github.com/leonia976/ytdlp-gui/releases).
+2. Scarica il file di installazione adatto al tuo sistema operativo (es. `.exe` o `.msi` per Windows).
+3. Avvia il programma.
+
+> [!TIP]
+> **Windows SmartScreen / macOS:** Essendo un progetto indipendente non firmato digitalmente, il sistema operativo potrebbe mostrare un avviso di sicurezza al primo avvio. Clicca su *"Ulteriori informazioni"* -> *"Esegui comunque"* per procedere.
+
+
 ## ⚠️ Disclaimer
 
 Questo progetto è stato sviluppato **esclusivamente a scopo didattico e dimostrativo**. 
