@@ -87,7 +87,7 @@ Al termine della compilazione troverai:
 ```powershell
 pnpm tauri icon app-icon.png
 ```
-# Clona il repository
+## Clona il repository
 git clone [💾](https://github.com/leonia976/ytdlp-gui.git)
 
 ## 📥 Download
