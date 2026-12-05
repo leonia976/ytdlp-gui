@@ -4,6 +4,11 @@ Interfaccia grafica desktop moderna (tema **Carbon Dark / Terminal**) costruita 
 
 ---
 
+## 📸 Screenshot
+<img width="1028" height="862" alt="Screenshot_2" src="https://github.com/user-attachments/assets/c4074a9d-2dd2-409c-8a98-3850de900e1e" />
+<img width="1024" height="862" alt="Screenshot_3" src="https://github.com/user-attachments/assets/80535299-70d0-45eb-8c56-d8085698fcad" />
+
+
 ## Caratteristiche principali
 
 - **Setup e aggiornamento automatico**: al primo avvio scarica ed estrae automaticamente `yt-dlp.exe`, `ffmpeg.exe`, `ffprobe.exe`, `deno.exe` e `AtomicParsley.exe` in `%LOCALAPPDATA%\com.al.ytdlp-gui\bin`. Ad ogni apertura aggiorna silenziosamente in background `yt-dlp` e `deno`.
